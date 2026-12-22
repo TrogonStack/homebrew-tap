@@ -5,25 +5,25 @@ class Trg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.11.0/trg-0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "bbb1a33469e269d8323c8fe8b92d1ac1105082f2cc2d920ce2ccf16550f83beb"
+      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.21.0/trg-0.21.0-aarch64-apple-darwin.tar.gz"
+      sha256 "99ea93003d4dcc017f774a8cd15c6d716640e8035569b0348c8ac7b25bbe76b3"
     end
 
     on_intel do
-      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.11.0/trg-0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "33e0d40fadc2a8cd34657198b69f858a501cf1ab5ebfe7b6ecebdd9202242cb7"
+      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.21.0/trg-0.21.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4912c1e0a3cf8ebc37534d7f85408039b17770805a6401784c65ff38ccb41409"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.11.0/trg-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0875632d456c8b1317079d646248e4cd148ed2963f5dbd7f781f92144b95f7a8"
+      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.21.0/trg-0.21.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "919682e7875d239759e5a12e407b7fa82335a97acf1fe3439cbb24839d19c972"
     end
 
     on_intel do
-      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.11.0/trg-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "087e8d10906dc7ae171f0465e49b9459c75f461af18f272ed34f82ba6645110d"
+      url "https://github.com/TrogonStack/rusty-monorepo/releases/download/trg@v0.21.0/trg-0.21.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ae07461e25bcf4eda49fee62624d3a23f20ad72a79bb6e1f136f2eb07571326f"
     end
   end
 
